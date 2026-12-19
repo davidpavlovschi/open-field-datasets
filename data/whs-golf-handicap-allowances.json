@@ -1,0 +1,64 @@
+{
+  "name": "World Handicap System (WHS) Playing Handicap Format Allowances Table",
+  "category": "Golf Rules",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://scratchmaxx.com/tools/handicap-calculator/",
+  "columns": [
+    "Format",
+    "Competition Type",
+    "WHS Allowance",
+    "Notes"
+  ],
+  "rows": [
+    {
+      "Format": "Individual Stroke Play",
+      "Competition Type": "Medal / Net",
+      "WHS Allowance": "95%",
+      "Notes": "Applied to Course Handicap before rounding"
+    },
+    {
+      "Format": "Individual Stableford",
+      "Competition Type": "Points",
+      "WHS Allowance": "95%",
+      "Notes": "Net Double Bogey max hole score applies"
+    },
+    {
+      "Format": "Individual Match Play",
+      "Competition Type": "Head-to-Head",
+      "WHS Allowance": "100%",
+      "Notes": "Difference played off the lowest Course Handicap"
+    },
+    {
+      "Format": "Four-Ball Stroke Play",
+      "Competition Type": "2-Player Better Ball",
+      "WHS Allowance": "85%",
+      "Notes": "Each player receives 85% of Course Handicap"
+    },
+    {
+      "Format": "Four-Ball Match Play",
+      "Competition Type": "2-Player Better Ball",
+      "WHS Allowance": "90%",
+      "Notes": "Calculated off the low player after 90% scaling"
+    },
+    {
+      "Format": "Foursomes",
+      "Competition Type": "Alternate Shot",
+      "WHS Allowance": "50% of combined",
+      "Notes": "Combined team Course Handicaps x 0.50"
+    },
+    {
+      "Format": "2-Player Scramble",
+      "Competition Type": "Team",
+      "WHS Allowance": "35% low / 15% high",
+      "Notes": "Standard WHS recommended committee weighting"
+    },
+    {
+      "Format": "4-Player Scramble",
+      "Competition Type": "Team",
+      "WHS Allowance": "25% / 20% / 15% / 10%",
+      "Notes": "Ordered from lowest to highest Course Handicap"
+    }
+  ],
+  "notes": "Course Handicap (18 holes) = Handicap Index x (Slope Rating / 113) + (Course Rating - Par)."
+}

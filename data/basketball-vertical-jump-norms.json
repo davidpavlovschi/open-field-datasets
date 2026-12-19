@@ -1,0 +1,52 @@
+{
+  "name": "Basketball Standing Reach, Rim Clearance & Vertical Jump Benchmarks",
+  "category": "Basketball",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://hoopmaxxing.com/tools/vertical-jump-calculator/",
+  "columns": [
+    "Player Height",
+    "Est. Standing Reach",
+    "Vertical to Touch Rim (120 in)",
+    "Vertical to Dunk (126 in)"
+  ],
+  "rows": [
+    {
+      "Player Height": "5'8\" (173 cm)",
+      "Est. Standing Reach": "89 in (226 cm)",
+      "Vertical to Touch Rim (120 in)": "31 in",
+      "Vertical to Dunk (126 in)": "37 in"
+    },
+    {
+      "Player Height": "5'10\" (178 cm)",
+      "Est. Standing Reach": "92 in (234 cm)",
+      "Vertical to Touch Rim (120 in)": "28 in",
+      "Vertical to Dunk (126 in)": "34 in"
+    },
+    {
+      "Player Height": "6'0\" (183 cm)",
+      "Est. Standing Reach": "95 in (241 cm)",
+      "Vertical to Touch Rim (120 in)": "25 in",
+      "Vertical to Dunk (126 in)": "31 in"
+    },
+    {
+      "Player Height": "6'2\" (188 cm)",
+      "Est. Standing Reach": "98 in (249 cm)",
+      "Vertical to Touch Rim (120 in)": "22 in",
+      "Vertical to Dunk (126 in)": "28 in"
+    },
+    {
+      "Player Height": "6'4\" (193 cm)",
+      "Est. Standing Reach": "101 in (257 cm)",
+      "Vertical to Touch Rim (120 in)": "19 in",
+      "Vertical to Dunk (126 in)": "25 in"
+    },
+    {
+      "Player Height": "6'6\" (198 cm)",
+      "Est. Standing Reach": "104 in (264 cm)",
+      "Vertical to Touch Rim (120 in)": "16 in",
+      "Vertical to Dunk (126 in)": "22 in"
+    }
+  ],
+  "notes": "Actual dunk clearance depends on hand size, single- vs two-hand takeoff, and standing reach wingspan ratio."
+}

@@ -1,0 +1,46 @@
+{
+  "name": "On-Device Photo Vault Security & EXIF Metadata Verification Checklist",
+  "category": "Mobile Privacy",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://vaulteo.app/",
+  "columns": [
+    "Audit Area",
+    "Privacy Check",
+    "Why It Matters",
+    "Verification Method"
+  ],
+  "rows": [
+    {
+      "Audit Area": "Network Isolation",
+      "Privacy Check": "Zero cloud upload or account requirement",
+      "Why It Matters": "Eliminates server breach and third-party subpoena surface",
+      "Verification Method": "Test app in Airplane Mode from fresh install"
+    },
+    {
+      "Audit Area": "Local Encryption",
+      "Privacy Check": "Files encrypted at rest on device storage",
+      "Why It Matters": "Plain hidden folders remain readable via USB or file managers",
+      "Verification Method": "Inspect app container / export behavior"
+    },
+    {
+      "Audit Area": "EXIF GPS Coordinates",
+      "Privacy Check": "Check latitude, longitude, and camera serial tags",
+      "Why It Matters": "Photos shared outside a vault leak home and workplace coordinates",
+      "Verification Method": "Run image through local browser EXIF inspector"
+    },
+    {
+      "Audit Area": "System Gallery Leakage",
+      "Privacy Check": "Delete original from Recently Deleted after import",
+      "Why It Matters": "iOS and Android retain deleted originals for 30 days by default",
+      "Verification Method": "Confirm Trash / Recently Deleted is emptied"
+    },
+    {
+      "Audit Area": "Thumbnail Cache",
+      "Privacy Check": "Ensure OS backup does not mirror unencrypted thumbs",
+      "Why It Matters": "Cloud device backups can capture unencrypted cache folders",
+      "Verification Method": "Verify backup exclusion settings"
+    }
+  ],
+  "notes": "All checks can be run offline without uploading private images to any external server."
+}

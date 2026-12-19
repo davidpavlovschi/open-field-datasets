@@ -1,0 +1,35 @@
+{
+  "name": "Backyard Wildlife, Rock & Tree Field Observation Recording Schema",
+  "category": "Natural History",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://www.wildindex.app/",
+  "columns": [
+    "Observation Group",
+    "Primary Field Attributes",
+    "Recommended Photo Angles"
+  ],
+  "rows": [
+    {
+      "Observation Group": "Trees & Woody Plants",
+      "Primary Field Attributes": "Leaf arrangement (opposite vs alternate), bark fissures, buds, fruit",
+      "Recommended Photo Angles": "Whole crown, bark close-up, leaf upper + underside"
+    },
+    {
+      "Observation Group": "Rocks & Minerals",
+      "Primary Field Attributes": "Luster, streak color, crystal grain, cleavage, hardness",
+      "Recommended Photo Angles": "Fresh fractured surface + weathered face with coin scale"
+    },
+    {
+      "Observation Group": "Birds",
+      "Primary Field Attributes": "Silhouette, beak shape, wing bars, tail notch, habitat perch",
+      "Recommended Photo Angles": "Side profile + flight wing pattern"
+    },
+    {
+      "Observation Group": "Insects & Spiders",
+      "Primary Field Attributes": "Wing venation, antenna segments, leg count, host plant",
+      "Recommended Photo Angles": "Dorsal view + lateral head view"
+    }
+  ],
+  "notes": "Standalone natural-history observation template; record exact date, region, and micro-habitat alongside photos."
+}

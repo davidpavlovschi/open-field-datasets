@@ -1,0 +1,58 @@
+{
+  "name": "IPF 2027 Prohibited Stiff Knee Sleeve IDs & Provisional Grace Windows",
+  "category": "Powerlifting Rules",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://trainpowerlifting.com/tools/ipf-knee-sleeve-checker/",
+  "columns": [
+    "IPF ID",
+    "Brand & Model",
+    "Status From Jan 1, 2027",
+    "Lookalike / Grace Distinction"
+  ],
+  "rows": [
+    {
+      "IPF ID": "270",
+      "Brand & Model": "INZER ErgoPro & ErgoPro Kona Knee Sleeves",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "Standard INZER Knee Sleeves (ID 269) stay approved"
+    },
+    {
+      "IPF ID": "127",
+      "Brand & Model": "Titan Knee Sleeves (TKS) 7mm",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "Titan Yellow Jacket (ID 130) grace window ends Apr 30, 2027"
+    },
+    {
+      "IPF ID": "113",
+      "Brand & Model": "ONI Knee Sleeve Pro (Equipped & Classic)",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "New ONI ID 412 is pending and illegal until cleared"
+    },
+    {
+      "IPF ID": "221-1",
+      "Brand & Model": "Strength Shop 7mm Inferno PRO Extra Stiff Black",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "Standard Strength Shop Inferno (ID 221) stays approved"
+    },
+    {
+      "IPF ID": "205",
+      "Brand & Model": "Fortex Knee Sleeves 7mm Extra Stiff",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "Fortex Regular 7mm (ID 204) grace window ends Apr 30, 2027"
+    },
+    {
+      "IPF ID": "100",
+      "Brand & Model": "A7 Hourglass Rigor Mortis Knee Sleeves",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "A7 Flexi (101), Stiff (102), CONE (196) pending on Dec 8 list"
+    },
+    {
+      "IPF ID": "73",
+      "Brand & Model": "Stoic Heavy Knee Sleeve",
+      "Status From Jan 1, 2027": "Prohibited",
+      "Lookalike / Grace Distinction": "Stoic is not listed as an approved 2027-2030 supplier"
+    }
+  ],
+  "notes": "Source notices: official IPF October 14, 2026 prohibition notice and December 8, 2026 provisional IPF Approved List (V3-1) at powerlifting.sport."
+}

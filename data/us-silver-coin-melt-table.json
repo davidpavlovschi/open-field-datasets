@@ -1,0 +1,80 @@
+{
+  "name": "Historical US & World Circulating Silver Coin Alloy & ASW Table",
+  "category": "Numismatics",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://getcoinr.com/tools/silver-coin-melt-calculator/",
+  "columns": [
+    "Coin Issue",
+    "Years",
+    "Fineness",
+    "Gross Weight (g)",
+    "Actual Silver Weight (troy oz)"
+  ],
+  "rows": [
+    {
+      "Coin Issue": "US Silver Dollar (Morgan / Peace)",
+      "Years": "1878-1935",
+      "Fineness": "90.0%",
+      "Gross Weight (g)": "26.73 g",
+      "Actual Silver Weight (troy oz)": "0.77344 oz"
+    },
+    {
+      "Coin Issue": "US Half Dollar (Walking/Franklin/1964 Kennedy)",
+      "Years": "1916-1964",
+      "Fineness": "90.0%",
+      "Gross Weight (g)": "12.50 g",
+      "Actual Silver Weight (troy oz)": "0.36169 oz"
+    },
+    {
+      "Coin Issue": "US Kennedy Half Dollar (40% Clad)",
+      "Years": "1965-1970",
+      "Fineness": "40.0%",
+      "Gross Weight (g)": "11.50 g",
+      "Actual Silver Weight (troy oz)": "0.14792 oz"
+    },
+    {
+      "Coin Issue": "US Quarter (Barber/Standing/Washington)",
+      "Years": "1892-1964",
+      "Fineness": "90.0%",
+      "Gross Weight (g)": "6.25 g",
+      "Actual Silver Weight (troy oz)": "0.18084 oz"
+    },
+    {
+      "Coin Issue": "US Dime (Mercury/Roosevelt)",
+      "Years": "1916-1964",
+      "Fineness": "90.0%",
+      "Gross Weight (g)": "2.50 g",
+      "Actual Silver Weight (troy oz)": "0.07234 oz"
+    },
+    {
+      "Coin Issue": "US Jefferson War Nickel",
+      "Years": "1942-1945",
+      "Fineness": "35.0%",
+      "Gross Weight (g)": "5.00 g",
+      "Actual Silver Weight (troy oz)": "0.05626 oz"
+    },
+    {
+      "Coin Issue": "UK Pre-1920 Shilling",
+      "Years": "1816-1919",
+      "Fineness": "92.5%",
+      "Gross Weight (g)": "5.66 g",
+      "Actual Silver Weight (troy oz)": "0.16820 oz"
+    },
+    {
+      "Coin Issue": "French 5 Francs Semeuse",
+      "Years": "1960-1969",
+      "Fineness": "83.5%",
+      "Gross Weight (g)": "12.00 g",
+      "Actual Silver Weight (troy oz)": "0.32215 oz"
+    },
+    {
+      "Coin Issue": "Swiss 1 Franc Helvetia",
+      "Years": "1875-1967",
+      "Fineness": "83.5%",
+      "Gross Weight (g)": "5.00 g",
+      "Actual Silver Weight (troy oz)": "0.13423 oz"
+    }
+  ],
+  "notes": "Melt value = ASW (troy oz) x current silver spot price; numismatic collector premiums for rare mint marks or uncirculated grades can exceed melt value."
+}

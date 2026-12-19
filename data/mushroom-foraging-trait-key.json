@@ -1,0 +1,45 @@
+{
+  "name": "Field Mycology Morphological Trait Key & Spore-Print Schema",
+  "category": "Field Biology",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://foragrai.com/tools/mushroom-trait-key/",
+  "columns": [
+    "Trait Group",
+    "Primary Observed States",
+    "Diagnostic Significance"
+  ],
+  "rows": [
+    {
+      "Trait Group": "Fertile Surface",
+      "Primary Observed States": "True gills, false ridges, pores/tubes, teeth/spines, smooth",
+      "Diagnostic Significance": "Separates chanterelles from gilled lookalikes and boletes from agarics"
+    },
+    {
+      "Trait Group": "Gill Attachment",
+      "Primary Observed States": "Free, adnexed, adnate, notched/sinuate, decurrent",
+      "Diagnostic Significance": "Key separator for Amanita (free) vs Clitocybe/Omphalotus (decurrent)"
+    },
+    {
+      "Trait Group": "Spore Print Color",
+      "Primary Observed States": "White, cream, pink, ochre/rust-brown, chocolate, purple-black",
+      "Diagnostic Significance": "Mandatory safety step separating white-spored Amanita from Agaricus"
+    },
+    {
+      "Trait Group": "Stem Base & Veil",
+      "Primary Observed States": "Volva cup, bulbous base, ring/annulus, cortina web, none",
+      "Diagnostic Significance": "Presence of a volva + white gills is a critical red-flag check"
+    },
+    {
+      "Trait Group": "Substrate",
+      "Primary Observed States": "Soil/mycorrhizal, dead hardwood, dead conifer, living wood, dung",
+      "Diagnostic Significance": "Host tree pairing narrows lookalike candidates rapidly"
+    },
+    {
+      "Trait Group": "Bruising & Latex",
+      "Primary Observed States": "Instant blue, slow brown, yellow stain, white/orange milk, none",
+      "Diagnostic Significance": "Diagnostic in Lactarius, Boletaceae, and Agaricus sections"
+    }
+  ],
+  "notes": "Never rely on a single photo or visual match for edibility; verify every diagnostic trait and consult a local mycological society."
+}

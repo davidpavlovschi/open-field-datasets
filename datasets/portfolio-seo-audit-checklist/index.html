@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical SEO, Site Verification &amp; Indie Portfolio Launch Checklist | Open Field Datasets</title>
+<meta name="description" content="Concise technical checklist covering Google Search Console domain verification, XML sitemap hygiene, canonical URLs, JSON-LD structured data, and lightweight creator portfolio pages.">
+<link rel="canonical" href="https://davidpavlovschi.github.io/open-field-datasets/datasets/portfolio-seo-audit-checklist/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Technical SEO, Site Verification & Indie Portfolio Launch Checklist", "description": "Concise technical checklist covering Google Search Console domain verification, XML sitemap hygiene, canonical URLs, JSON-LD structured data, and lightweight creator portfolio pages.", "url": "https://davidpavlovschi.github.io/open-field-datasets/datasets/portfolio-seo-audit-checklist/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "dateModified": "2026-12-19", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://davidpavlovschi.github.io/open-field-datasets/data/portfolio-seo-audit-checklist.json"}}</script>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--accent:#58a6ff;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding:36px 20px 64px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted);margin-bottom:10px}
+h1{font-size:28px;line-height:1.25;margin:6px 0 12px}
+p.lead{color:#c9d1d9;font-size:16px;margin:0 0 22px}
+.box{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:#c9d1d9;background:#1c2128;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px}
+.card h3{margin:4px 0 6px;font-size:16px}
+.card p{margin:0;font-size:13.5px;color:var(--muted)}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p><a href="https://davidpavlovschi.github.io/open-field-datasets/">&larr; All Open Reference Datasets</a></p>
+  <span class="badge">Web Engineering</span>
+  <h1>Technical SEO, Site Verification &amp; Indie Portfolio Launch Checklist</h1>
+  <p class="lead">Concise technical checklist covering Google Search Console domain verification, XML sitemap hygiene, canonical URLs, JSON-LD structured data, and lightweight creator portfolio pages.</p>
+
+  <div class="box">
+    <strong>Interactive companion tool &amp; primary reference:</strong>
+    <a href="https://seoformy.app/">SEOForMy Technical SEO Toolkit</a>
+    <ul><li><a href="https://popout.page/">Popout Lightweight Creator Portfolio Pages</a></li><li><a href="https://www.dovedstudio.com/">Doved Studio Mobile &amp; Web Engineering</a></li></ul>
+    <p style="margin:8px 0 0;font-size:13.5px;color:#8b949e">
+      Machine-readable export: <a href="https://davidpavlovschi.github.io/open-field-datasets/data/portfolio-seo-audit-checklist.json">Download JSON (portfolio-seo-audit-checklist.json)</a> &middot; License: CC0-1.0 &middot; Updated 2026-12-19
+    </p>
+  </div>
+
+  <table>
+    <thead><tr><th>Check</th><th>Target Specification</th><th>Common Failure Mode</th></tr></thead>
+    <tbody><tr><td>Canonical Host</td><td>Single 301 redirect from www to apex (or vice versa)</td><td>Split indexing across HTTP, www, and apex</td></tr>
+<tr><td>Sitemap Index</td><td>HTTP 200 XML sitemap submitted in GSC &amp; Bing</td><td>Stale 404 URLs or non-canonical URLs inside sitemap</td></tr>
+<tr><td>Robots.txt</td><td>Explicit Allow: / for Googlebot and Bingbot</td><td>Accidental global Disallow: / inherited from staging</td></tr>
+<tr><td>Structured Data</td><td>Valid Dataset / SoftwareApplication / WebApplication JSON-LD</td><td>Invalid dates or mismatched canonical URLs</td></tr>
+<tr><td>Internal Linking</td><td>2-5 contextual links from hub guides to utility pages</td><td>Orphaned tool routes unreachable from main nav</td></tr></tbody>
+  </table>
+
+  <div class="box">
+    <strong>Methodology &amp; Notes</strong>
+    <p style="margin:6px 0 0">Verify every check directly against live HTTP headers and Google Search Console URL Inspection.</p>
+  </div>
+
+  <footer>
+    Published in <a href="https://github.com/davidpavlovschi/open-field-datasets">davidpavlovschi/open-field-datasets</a> under CC0-1.0.
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "name": "World Taekwondo 2025-2028 Kyorugi Scoring & Taegeuk Poomsae Table",
+  "category": "Taekwondo",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://taekwondo-ai.com/tools/taekwondo-scoreboard/",
+  "columns": [
+    "Action / Form",
+    "Points / Rank",
+    "Rule Note"
+  ],
+  "rows": [
+    {
+      "Action / Form": "Valid punch to trunk protector",
+      "Points / Rank": "1 pt",
+      "Rule Note": "Straight punch with clenched fist"
+    },
+    {
+      "Action / Form": "Valid kick to trunk protector",
+      "Points / Rank": "2 pts",
+      "Rule Note": "Standard non-turning trunk kick"
+    },
+    {
+      "Action / Form": "Valid kick to head",
+      "Points / Rank": "3 pts",
+      "Rule Note": "Controlled legal contact to head target"
+    },
+    {
+      "Action / Form": "Valid turning kick to trunk",
+      "Points / Rank": "4 pts",
+      "Rule Note": "2 base + 2 technical turning bonus"
+    },
+    {
+      "Action / Form": "Valid turning kick to head",
+      "Points / Rank": "6 pts (5 pts legacy)",
+      "Rule Note": "Updated 2025-2028 WT scoring cycle"
+    },
+    {
+      "Action / Form": "Gam-jeom penalty",
+      "Points / Rank": "+1 pt to opponent",
+      "Rule Note": "5 Gam-jeoms in a round forfeits that round"
+    },
+    {
+      "Action / Form": "Color-Belt Forms",
+      "Points / Rank": "Taegeuk 1-8 + Koryo",
+      "Rule Note": "Il Jang through Pal Jang, then 1st Dan Koryo"
+    }
+  ],
+  "notes": "Matches follow Best-of-3 rounds; winning two rounds wins the bout."
+}

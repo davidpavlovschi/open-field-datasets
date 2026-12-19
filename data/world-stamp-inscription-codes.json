@@ -1,0 +1,75 @@
+{
+  "name": "World Postage Stamp Non-English Country Inscription Lookup Table",
+  "category": "Philately",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://stamplyai.com/tools/stamp-inscription-decoder/",
+  "columns": [
+    "Stamp Inscription",
+    "Issuing Country / Territory",
+    "Language / Script Note"
+  ],
+  "rows": [
+    {
+      "Stamp Inscription": "Helvetia",
+      "Issuing Country / Territory": "Switzerland",
+      "Language / Script Note": "Latin name used across German, French, Italian, and Romansh cantons"
+    },
+    {
+      "Stamp Inscription": "Magyar Posta",
+      "Issuing Country / Territory": "Hungary",
+      "Language / Script Note": "Hungarian endonym"
+    },
+    {
+      "Stamp Inscription": "Suomi / Finland",
+      "Issuing Country / Territory": "Finland",
+      "Language / Script Note": "Bilingual Finnish and Swedish inscription"
+    },
+    {
+      "Stamp Inscription": "Sverige",
+      "Issuing Country / Territory": "Sweden",
+      "Language / Script Note": "Swedish endonym"
+    },
+    {
+      "Stamp Inscription": "Eire",
+      "Issuing Country / Territory": "Ireland",
+      "Language / Script Note": "Irish Gaelic inscription"
+    },
+    {
+      "Stamp Inscription": "Hellas / ΕΛΛΑΣ",
+      "Issuing Country / Territory": "Greece",
+      "Language / Script Note": "Greek script / transliteration"
+    },
+    {
+      "Stamp Inscription": "CCCP / Почта СССР",
+      "Issuing Country / Territory": "Soviet Union (historical)",
+      "Language / Script Note": "Cyrillic USSR (1923-1991)"
+    },
+    {
+      "Stamp Inscription": "Osterreich / Deutschosterreich",
+      "Issuing Country / Territory": "Austria",
+      "Language / Script Note": "German endonym"
+    },
+    {
+      "Stamp Inscription": "Polska",
+      "Issuing Country / Territory": "Poland",
+      "Language / Script Note": "Polish endonym"
+    },
+    {
+      "Stamp Inscription": "Cesko / Ceskoslovensko",
+      "Issuing Country / Territory": "Czechia / Czechoslovakia",
+      "Language / Script Note": "Pre- and post-1993 inscriptions"
+    },
+    {
+      "Stamp Inscription": "Shqiperia / Shqiptare",
+      "Issuing Country / Territory": "Albania",
+      "Language / Script Note": "Albanian endonym"
+    },
+    {
+      "Stamp Inscription": "日本郵便 (Nihon Yubin)",
+      "Issuing Country / Territory": "Japan",
+      "Language / Script Note": "Kanji postal inscription"
+    }
+  ],
+  "notes": "Great Britain is the only UPU member state exempt from printing its country name on postage stamps, using the monarch silhouette instead."
+}

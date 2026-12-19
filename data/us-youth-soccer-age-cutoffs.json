@@ -1,0 +1,94 @@
+{
+  "name": "US Youth Soccer 2026-27 & 2027-28 School-Year Age Cutoff Matrix (Aug 1 - Jul 31)",
+  "category": "Youth Sports",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://soccermaxxing.com/tools/us-youth-soccer-age-group-calculator/",
+  "columns": [
+    "Age Group",
+    "2026-27 Birth Window",
+    "2027-28 Birth Window",
+    "Format",
+    "Ball Size"
+  ],
+  "rows": [
+    {
+      "Age Group": "U8",
+      "2026-27 Birth Window": "Aug 1, 2018 - Jul 31, 2019",
+      "2027-28 Birth Window": "Aug 1, 2019 - Jul 31, 2020",
+      "Format": "4v4",
+      "Ball Size": "Size 3"
+    },
+    {
+      "Age Group": "U9",
+      "2026-27 Birth Window": "Aug 1, 2017 - Jul 31, 2018",
+      "2027-28 Birth Window": "Aug 1, 2018 - Jul 31, 2019",
+      "Format": "7v7",
+      "Ball Size": "Size 4"
+    },
+    {
+      "Age Group": "U10",
+      "2026-27 Birth Window": "Aug 1, 2016 - Jul 31, 2017",
+      "2027-28 Birth Window": "Aug 1, 2017 - Jul 31, 2018",
+      "Format": "7v7",
+      "Ball Size": "Size 4"
+    },
+    {
+      "Age Group": "U11",
+      "2026-27 Birth Window": "Aug 1, 2015 - Jul 31, 2016",
+      "2027-28 Birth Window": "Aug 1, 2016 - Jul 31, 2017",
+      "Format": "9v9",
+      "Ball Size": "Size 4"
+    },
+    {
+      "Age Group": "U12",
+      "2026-27 Birth Window": "Aug 1, 2014 - Jul 31, 2015",
+      "2027-28 Birth Window": "Aug 1, 2015 - Jul 31, 2016",
+      "Format": "9v9",
+      "Ball Size": "Size 4"
+    },
+    {
+      "Age Group": "U13",
+      "2026-27 Birth Window": "Aug 1, 2013 - Jul 31, 2014",
+      "2027-28 Birth Window": "Aug 1, 2014 - Jul 31, 2015",
+      "Format": "11v11",
+      "Ball Size": "Size 5"
+    },
+    {
+      "Age Group": "U14",
+      "2026-27 Birth Window": "Aug 1, 2012 - Jul 31, 2013",
+      "2027-28 Birth Window": "Aug 1, 2013 - Jul 31, 2014",
+      "Format": "11v11",
+      "Ball Size": "Size 5"
+    },
+    {
+      "Age Group": "U15",
+      "2026-27 Birth Window": "Aug 1, 2011 - Jul 31, 2012",
+      "2027-28 Birth Window": "Aug 1, 2012 - Jul 31, 2013",
+      "Format": "11v11",
+      "Ball Size": "Size 5"
+    },
+    {
+      "Age Group": "U16",
+      "2026-27 Birth Window": "Aug 1, 2010 - Jul 31, 2011",
+      "2027-28 Birth Window": "Aug 1, 2011 - Jul 31, 2012",
+      "Format": "11v11",
+      "Ball Size": "Size 5"
+    },
+    {
+      "Age Group": "U17",
+      "2026-27 Birth Window": "Aug 1, 2009 - Jul 31, 2010",
+      "2027-28 Birth Window": "Aug 1, 2010 - Jul 31, 2011",
+      "Format": "11v11",
+      "Ball Size": "Size 5"
+    },
+    {
+      "Age Group": "U19",
+      "2026-27 Birth Window": "Aug 1, 2007 - Jul 31, 2009",
+      "2027-28 Birth Window": "Aug 1, 2008 - Jul 31, 2010",
+      "Format": "11v11",
+      "Ball Size": "Size 5"
+    }
+  ],
+  "notes": "Confirm state-association implementation rules for local recreational vs travel divisions before tryout registration."
+}

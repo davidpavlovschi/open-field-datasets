@@ -1,0 +1,138 @@
+{
+  "name": "YouTube Shorts Breakout Hook Benchmark Dataset (35,066 Shorts)",
+  "category": "Creator Analytics",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://outformat.com/hooks/",
+  "columns": [
+    "Niche",
+    "Verified Openings",
+    "Formats",
+    "Question Openings",
+    "Median Multiple",
+    "Top Short Views"
+  ],
+  "rows": [
+    {
+      "Niche": "Contractors",
+      "Verified Openings": 24,
+      "Formats": 7,
+      "Question Openings": 0,
+      "Median Multiple": "27x",
+      "Top Short Views": "21,000,000"
+    },
+    {
+      "Niche": "Personal trainers",
+      "Verified Openings": 22,
+      "Formats": 7,
+      "Question Openings": 9,
+      "Median Multiple": "9x",
+      "Top Short Views": "33,000,000"
+    },
+    {
+      "Niche": "Tattoo artists",
+      "Verified Openings": 21,
+      "Formats": 7,
+      "Question Openings": 8,
+      "Median Multiple": "73x",
+      "Top Short Views": "7,300,000"
+    },
+    {
+      "Niche": "Barbers",
+      "Verified Openings": 20,
+      "Formats": 7,
+      "Question Openings": 6,
+      "Median Multiple": "38.5x",
+      "Top Short Views": "14,000,000"
+    },
+    {
+      "Niche": "Photographers",
+      "Verified Openings": 19,
+      "Formats": 8,
+      "Question Openings": 4,
+      "Median Multiple": "9x",
+      "Top Short Views": "860,000"
+    },
+    {
+      "Niche": "Nail artists",
+      "Verified Openings": 12,
+      "Formats": 7,
+      "Question Openings": 3,
+      "Median Multiple": "165x",
+      "Top Short Views": "52,000,000"
+    },
+    {
+      "Niche": "Yoga instructors",
+      "Verified Openings": 12,
+      "Formats": 7,
+      "Question Openings": 4,
+      "Median Multiple": "15.5x",
+      "Top Short Views": "680,000"
+    },
+    {
+      "Niche": "Hair stylists",
+      "Verified Openings": 10,
+      "Formats": 7,
+      "Question Openings": 4,
+      "Median Multiple": "19.5x",
+      "Top Short Views": "2,300,000"
+    },
+    {
+      "Niche": "Real estate agents",
+      "Verified Openings": 9,
+      "Formats": 7,
+      "Question Openings": 1,
+      "Median Multiple": "105x",
+      "Top Short Views": "9,500,000"
+    },
+    {
+      "Niche": "Makeup artists",
+      "Verified Openings": 9,
+      "Formats": 7,
+      "Question Openings": 2,
+      "Median Multiple": "13x",
+      "Top Short Views": "14,000,000"
+    },
+    {
+      "Niche": "Car detailers",
+      "Verified Openings": 8,
+      "Formats": 7,
+      "Question Openings": 2,
+      "Median Multiple": "25x",
+      "Top Short Views": "21,000,000"
+    },
+    {
+      "Niche": "Dentists",
+      "Verified Openings": 7,
+      "Formats": 8,
+      "Question Openings": 2,
+      "Median Multiple": "14x",
+      "Top Short Views": "1,400,000"
+    },
+    {
+      "Niche": "Bakers",
+      "Verified Openings": 5,
+      "Formats": 7,
+      "Question Openings": 0,
+      "Median Multiple": "164x",
+      "Top Short Views": "5,500,000"
+    },
+    {
+      "Niche": "Restaurants",
+      "Verified Openings": 3,
+      "Formats": 7,
+      "Question Openings": 0,
+      "Median Multiple": "8x",
+      "Top Short Views": "10,000,000"
+    },
+    {
+      "Niche": "Dog groomers",
+      "Verified Openings": 2,
+      "Formats": 7,
+      "Question Openings": 0,
+      "Median Multiple": "89x",
+      "Top Short Views": "322,000"
+    }
+  ],
+  "notes": "Headline findings: 98% of 183 verified breakout openings start speaking within 1 second (median 0.0 s), median opening sentence length is 12 words, median first visual cut lands at 2.53 seconds, and 75% open with a statement rather than a question."
+}

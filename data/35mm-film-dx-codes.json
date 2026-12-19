@@ -1,0 +1,58 @@
+{
+  "name": "35mm Film Cassette DX CAS Code Reference Table (ISO & Latitude)",
+  "category": "Analog Photography",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://getbacklit.app/tools/dx-code-decoder/",
+  "columns": [
+    "ISO Speed",
+    "Row 1 Contacts (S1-S5)",
+    "Common 35mm Stock Examples",
+    "Scanning Note"
+  ],
+  "rows": [
+    {
+      "ISO Speed": "ISO 50",
+      "Row 1 Contacts (S1-S5)": "C-B-C-B-B",
+      "Common 35mm Stock Examples": "CineStill 50D, Ilford Pan F Plus 50",
+      "Scanning Note": "Fine grain; watch shadow noise on phone sensors"
+    },
+    {
+      "ISO Speed": "ISO 100",
+      "Row 1 Contacts (S1-S5)": "C-B-B-C-B",
+      "Common 35mm Stock Examples": "Kodak Ektar 100, Ilford FP4 Plus",
+      "Scanning Note": "High saturation; lock manual white balance on clear leader"
+    },
+    {
+      "ISO Speed": "ISO 200",
+      "Row 1 Contacts (S1-S5)": "C-B-B-B-C",
+      "Common 35mm Stock Examples": "Kodak Gold 200, Kodak ColorPlus 200",
+      "Scanning Note": "Warm C-41 orange mask; lift film 5mm off OLED screen"
+    },
+    {
+      "ISO Speed": "ISO 400",
+      "Row 1 Contacts (S1-S5)": "C-C-B-B-B",
+      "Common 35mm Stock Examples": "Kodak Portra 400, Tri-X 400, HP5 Plus",
+      "Scanning Note": "Wide exposure latitude; best starter test roll for phone scanning"
+    },
+    {
+      "ISO Speed": "ISO 800",
+      "Row 1 Contacts (S1-S5)": "C-C-C-B-B",
+      "Common 35mm Stock Examples": "CineStill 800T, Kodak Portra 800",
+      "Scanning Note": "Tungsten stocks need cooler inversion color balance"
+    },
+    {
+      "ISO Speed": "ISO 1600",
+      "Row 1 Contacts (S1-S5)": "C-C-B-C-B",
+      "Common 35mm Stock Examples": "Fujifilm Natura 1600, pushed HP5",
+      "Scanning Note": "Set light pad to 100% brightness to eliminate PWM banding"
+    },
+    {
+      "ISO Speed": "ISO 3200",
+      "Row 1 Contacts (S1-S5)": "C-C-B-B-C",
+      "Common 35mm Stock Examples": "Ilford Delta 3200, Kodak T-Max P3200",
+      "Scanning Note": "Emphasize monochrome channel inversion without orange-mask compensation"
+    }
+  ],
+  "notes": "C = conductive bare metal contact; B = non-conductive black insulated contact. Contact 1 on Row 1 and Row 2 is always common ground."
+}

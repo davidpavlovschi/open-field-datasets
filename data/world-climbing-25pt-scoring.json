@@ -1,0 +1,52 @@
+{
+  "name": "World Climbing 25-Point Bouldering Competition Scoring Reference",
+  "category": "Climbing Rules",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://boulderingai.com/tools/bouldering-competition-score-calculator/",
+  "columns": [
+    "Outcome on Boulder",
+    "Attempts",
+    "Points Awarded",
+    "Calculation"
+  ],
+  "rows": [
+    {
+      "Outcome on Boulder": "Flash (Top on 1st try)",
+      "Attempts": "1",
+      "Points Awarded": "25.0",
+      "Calculation": "25.0 - 0.0"
+    },
+    {
+      "Outcome on Boulder": "Top on 2nd try",
+      "Attempts": "2",
+      "Points Awarded": "24.9",
+      "Calculation": "25.0 - (1 x 0.1)"
+    },
+    {
+      "Outcome on Boulder": "Top on 5th try",
+      "Attempts": "5",
+      "Points Awarded": "24.6",
+      "Calculation": "25.0 - (4 x 0.1)"
+    },
+    {
+      "Outcome on Boulder": "Zone on 1st try (no Top)",
+      "Attempts": "1",
+      "Points Awarded": "10.0",
+      "Calculation": "10.0 - 0.0"
+    },
+    {
+      "Outcome on Boulder": "Zone on 3rd try (no Top)",
+      "Attempts": "3",
+      "Points Awarded": "9.8",
+      "Calculation": "10.0 - (2 x 0.1)"
+    },
+    {
+      "Outcome on Boulder": "No Zone reached",
+      "Attempts": "Any",
+      "Points Awarded": "0.0",
+      "Calculation": "0.0"
+    }
+  ],
+  "notes": "In a 4-boulder round the maximum score is 100.0 points; an extra failed attempt after securing a Zone does not penalize the Zone score if no Top is reached."
+}

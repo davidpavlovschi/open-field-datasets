@@ -1,0 +1,46 @@
+{
+  "name": "Adult Handgrip Dynamometer Strength Norms & Rice-Bucket Conditioning",
+  "category": "Strength Training",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://gripmaxxing.app/tools/rice-bucket-timer/",
+  "columns": [
+    "Age Group",
+    "Male Dominant Median (kg)",
+    "Female Dominant Median (kg)",
+    "Training Focus"
+  ],
+  "rows": [
+    {
+      "Age Group": "20-29",
+      "Male Dominant Median (kg)": "47 - 54 kg",
+      "Female Dominant Median (kg)": "29 - 34 kg",
+      "Training Focus": "Crush, pinch, and extensor balance"
+    },
+    {
+      "Age Group": "30-39",
+      "Male Dominant Median (kg)": "46 - 53 kg",
+      "Female Dominant Median (kg)": "29 - 34 kg",
+      "Training Focus": "Thick-bar holds and wrist radial/ulnar work"
+    },
+    {
+      "Age Group": "40-49",
+      "Male Dominant Median (kg)": "44 - 51 kg",
+      "Female Dominant Median (kg)": "27 - 32 kg",
+      "Training Focus": "Tendon durability and high-rep rice-bucket blood flow"
+    },
+    {
+      "Age Group": "50-59",
+      "Male Dominant Median (kg)": "41 - 47 kg",
+      "Female Dominant Median (kg)": "25 - 30 kg",
+      "Training Focus": "Isometric dead hangs and finger extension"
+    },
+    {
+      "Age Group": "60-69",
+      "Male Dominant Median (kg)": "36 - 42 kg",
+      "Female Dominant Median (kg)": "22 - 27 kg",
+      "Training Focus": "Longevity benchmark preservation"
+    }
+  ],
+  "notes": "Grip strength correlates strongly with overall upper-body longevity; pair flexor gripping with finger extensor drills to avoid medial epicondylitis."
+}

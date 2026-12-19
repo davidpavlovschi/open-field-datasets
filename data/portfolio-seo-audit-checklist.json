@@ -1,0 +1,40 @@
+{
+  "name": "Technical SEO, Site Verification & Indie Portfolio Launch Checklist",
+  "category": "Web Engineering",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://seoformy.app/",
+  "columns": [
+    "Check",
+    "Target Specification",
+    "Common Failure Mode"
+  ],
+  "rows": [
+    {
+      "Check": "Canonical Host",
+      "Target Specification": "Single 301 redirect from www to apex (or vice versa)",
+      "Common Failure Mode": "Split indexing across HTTP, www, and apex"
+    },
+    {
+      "Check": "Sitemap Index",
+      "Target Specification": "HTTP 200 XML sitemap submitted in GSC & Bing",
+      "Common Failure Mode": "Stale 404 URLs or non-canonical URLs inside sitemap"
+    },
+    {
+      "Check": "Robots.txt",
+      "Target Specification": "Explicit Allow: / for Googlebot and Bingbot",
+      "Common Failure Mode": "Accidental global Disallow: / inherited from staging"
+    },
+    {
+      "Check": "Structured Data",
+      "Target Specification": "Valid Dataset / SoftwareApplication / WebApplication JSON-LD",
+      "Common Failure Mode": "Invalid dates or mismatched canonical URLs"
+    },
+    {
+      "Check": "Internal Linking",
+      "Target Specification": "2-5 contextual links from hub guides to utility pages",
+      "Common Failure Mode": "Orphaned tool routes unreachable from main nav"
+    }
+  ],
+  "notes": "Verify every check directly against live HTTP headers and Google Search Console URL Inspection."
+}

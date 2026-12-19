@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text-to-Speech Listening Speed &amp; Document Audio Duration Reference | Open Field Datasets</title>
+<meta name="description" content="Duration lookup table mapping standard document lengths (articles, research papers, novels) to audio listening time across 1.0x through 3.0x speech rates for offline TTS readers.">
+<link rel="canonical" href="https://davidpavlovschi.github.io/open-field-datasets/datasets/document-reading-speed-wpm/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Text-to-Speech Listening Speed & Document Audio Duration Reference", "description": "Duration lookup table mapping standard document lengths (articles, research papers, novels) to audio listening time across 1.0x through 3.0x speech rates for offline TTS readers.", "url": "https://davidpavlovschi.github.io/open-field-datasets/datasets/document-reading-speed-wpm/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "dateModified": "2026-12-19", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://davidpavlovschi.github.io/open-field-datasets/data/document-reading-speed-wpm.json"}}</script>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--accent:#58a6ff;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding:36px 20px 64px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted);margin-bottom:10px}
+h1{font-size:28px;line-height:1.25;margin:6px 0 12px}
+p.lead{color:#c9d1d9;font-size:16px;margin:0 0 22px}
+.box{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:#c9d1d9;background:#1c2128;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px}
+.card h3{margin:4px 0 6px;font-size:16px}
+.card p{margin:0;font-size:13.5px;color:var(--muted)}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p><a href="https://davidpavlovschi.github.io/open-field-datasets/">&larr; All Open Reference Datasets</a></p>
+  <span class="badge">Accessibility &amp; Audio</span>
+  <h1>Text-to-Speech Listening Speed &amp; Document Audio Duration Reference</h1>
+  <p class="lead">Duration lookup table mapping standard document lengths (articles, research papers, novels) to audio listening time across 1.0x through 3.0x speech rates for offline TTS readers.</p>
+
+  <div class="box">
+    <strong>Interactive companion tool &amp; primary reference:</strong>
+    <a href="https://aloudeo.app/tools/listening-time/">Aloudeo Listening Time Calculator &amp; Offline TTS Reader</a>
+    <ul><li><a href="https://aloudeo.app/">Aloudeo Offline Reader</a></li></ul>
+    <p style="margin:8px 0 0;font-size:13.5px;color:#8b949e">
+      Machine-readable export: <a href="https://davidpavlovschi.github.io/open-field-datasets/data/document-reading-speed-wpm.json">Download JSON (document-reading-speed-wpm.json)</a> &middot; License: CC0-1.0 &middot; Updated 2026-12-19
+    </p>
+  </div>
+
+  <table>
+    <thead><tr><th>Document Type</th><th>Word Count</th><th>1.0x (160 WPM)</th><th>1.5x (240 WPM)</th><th>2.0x (320 WPM)</th><th>3.0x (480 WPM)</th></tr></thead>
+    <tbody><tr><td>Long-form web article</td><td>2,500 words</td><td>15m 38s</td><td>10m 25s</td><td>7m 49s</td><td>5m 13s</td></tr>
+<tr><td>Academic paper (12 pp)</td><td>6,000 words</td><td>37m 30s</td><td>25m 00s</td><td>18m 45s</td><td>12m 30s</td></tr>
+<tr><td>Short business report</td><td>15,000 words</td><td>1h 33m</td><td>1h 02m</td><td>46m 53s</td><td>31m 15s</td></tr>
+<tr><td>Non-fiction book</td><td>65,000 words</td><td>6h 46m</td><td>4h 31m</td><td>3h 23m</td><td>2h 15m</td></tr>
+<tr><td>Full-length novel</td><td>95,000 words</td><td>9h 54m</td><td>6h 36m</td><td>4h 57m</td><td>3h 18m</td></tr></tbody>
+  </table>
+
+  <div class="box">
+    <strong>Methodology &amp; Notes</strong>
+    <p style="margin:6px 0 0">Baseline natural narration sits around 150-170 WPM; experienced screen-reader and audio learners commonly comprehend technical prose cleanly at 1.75x-2.5x.</p>
+  </div>
+
+  <footer>
+    Published in <a href="https://github.com/davidpavlovschi/open-field-datasets">davidpavlovschi/open-field-datasets</a> under CC0-1.0.
+  </footer>
+</main>
+</body>
+</html>

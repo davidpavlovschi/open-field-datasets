@@ -1,0 +1,46 @@
+{
+  "name": "Bodyweight Calisthenics Skill & Strength Progression Benchmarks",
+  "category": "Bodyweight Training",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://calisthenicsai.app/tools/",
+  "columns": [
+    "Movement Pattern",
+    "Foundation",
+    "Intermediate",
+    "Advanced Milestone"
+  ],
+  "rows": [
+    {
+      "Movement Pattern": "Vertical Pull",
+      "Foundation": "8 strict pull-ups",
+      "Intermediate": "15 chest-to-bar pull-ups",
+      "Advanced Milestone": "Strict bar muscle-up / +45% BW pull-up"
+    },
+    {
+      "Movement Pattern": "Horizontal Push",
+      "Foundation": "20 chest-to-floor push-ups",
+      "Intermediate": "15 ring dips",
+      "Advanced Milestone": "Pseudo-planche push-ups / tuck planche"
+    },
+    {
+      "Movement Pattern": "Core Compression",
+      "Foundation": "20s hollow body hold",
+      "Intermediate": "15s floor L-sit",
+      "Advanced Milestone": "Strict toes-to-bar / dragon flag"
+    },
+    {
+      "Movement Pattern": "Lower Body",
+      "Foundation": "25 tempo squats",
+      "Intermediate": "8 Bulgarian split squats/leg",
+      "Advanced Milestone": "5 strict pistol squats per leg"
+    },
+    {
+      "Movement Pattern": "Overhead Balance",
+      "Foundation": "45s chest-to-wall handstand",
+      "Intermediate": "15s freestanding handstand",
+      "Advanced Milestone": "5 wall handstand push-ups"
+    }
+  ],
+  "notes": "Advance leverage only after owning clean joint alignment and controlled eccentric tempo at the prior tier."
+}

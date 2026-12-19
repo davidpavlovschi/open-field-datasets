@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Climbing 25-Point Bouldering Competition Scoring Reference | Open Field Datasets</title>
+<meta name="description" content="Concise scoring breakdown for the modern 25-point World Climbing (IFSC) bouldering format: 25 points per Top, 10 points per Zone, -0.1 per extra attempt, and Annex C count-back tie-break mechanics.">
+<link rel="canonical" href="https://davidpavlovschi.github.io/open-field-datasets/datasets/world-climbing-25pt-scoring/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "World Climbing 25-Point Bouldering Competition Scoring Reference", "description": "Concise scoring breakdown for the modern 25-point World Climbing (IFSC) bouldering format: 25 points per Top, 10 points per Zone, -0.1 per extra attempt, and Annex C count-back tie-break mechanics.", "url": "https://davidpavlovschi.github.io/open-field-datasets/datasets/world-climbing-25pt-scoring/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "dateModified": "2026-12-19", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://davidpavlovschi.github.io/open-field-datasets/data/world-climbing-25pt-scoring.json"}}</script>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--accent:#58a6ff;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding:36px 20px 64px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted);margin-bottom:10px}
+h1{font-size:28px;line-height:1.25;margin:6px 0 12px}
+p.lead{color:#c9d1d9;font-size:16px;margin:0 0 22px}
+.box{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:#c9d1d9;background:#1c2128;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px}
+.card h3{margin:4px 0 6px;font-size:16px}
+.card p{margin:0;font-size:13.5px;color:var(--muted)}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p><a href="https://davidpavlovschi.github.io/open-field-datasets/">&larr; All Open Reference Datasets</a></p>
+  <span class="badge">Climbing Rules</span>
+  <h1>World Climbing 25-Point Bouldering Competition Scoring Reference</h1>
+  <p class="lead">Concise scoring breakdown for the modern 25-point World Climbing (IFSC) bouldering format: 25 points per Top, 10 points per Zone, -0.1 per extra attempt, and Annex C count-back tie-break mechanics.</p>
+
+  <div class="box">
+    <strong>Interactive companion tool &amp; primary reference:</strong>
+    <a href="https://boulderingai.com/tools/bouldering-competition-score-calculator/">Bouldering AI World Climbing Score Calculator</a>
+    
+    <p style="margin:8px 0 0;font-size:13.5px;color:#8b949e">
+      Machine-readable export: <a href="https://davidpavlovschi.github.io/open-field-datasets/data/world-climbing-25pt-scoring.json">Download JSON (world-climbing-25pt-scoring.json)</a> &middot; License: CC0-1.0 &middot; Updated 2026-12-19
+    </p>
+  </div>
+
+  <table>
+    <thead><tr><th>Outcome on Boulder</th><th>Attempts</th><th>Points Awarded</th><th>Calculation</th></tr></thead>
+    <tbody><tr><td>Flash (Top on 1st try)</td><td>1</td><td>25.0</td><td>25.0 - 0.0</td></tr>
+<tr><td>Top on 2nd try</td><td>2</td><td>24.9</td><td>25.0 - (1 x 0.1)</td></tr>
+<tr><td>Top on 5th try</td><td>5</td><td>24.6</td><td>25.0 - (4 x 0.1)</td></tr>
+<tr><td>Zone on 1st try (no Top)</td><td>1</td><td>10.0</td><td>10.0 - 0.0</td></tr>
+<tr><td>Zone on 3rd try (no Top)</td><td>3</td><td>9.8</td><td>10.0 - (2 x 0.1)</td></tr>
+<tr><td>No Zone reached</td><td>Any</td><td>0.0</td><td>0.0</td></tr></tbody>
+  </table>
+
+  <div class="box">
+    <strong>Methodology &amp; Notes</strong>
+    <p style="margin:6px 0 0">In a 4-boulder round the maximum score is 100.0 points; an extra failed attempt after securing a Zone does not penalize the Zone score if no Top is reached.</p>
+  </div>
+
+  <footer>
+    Published in <a href="https://github.com/davidpavlovschi/open-field-datasets">davidpavlovschi/open-field-datasets</a> under CC0-1.0.
+  </footer>
+</main>
+</body>
+</html>

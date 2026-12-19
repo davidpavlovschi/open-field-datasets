@@ -1,0 +1,58 @@
+{
+  "name": "Text-to-Speech Listening Speed & Document Audio Duration Reference",
+  "category": "Accessibility & Audio",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://aloudeo.app/tools/listening-time/",
+  "columns": [
+    "Document Type",
+    "Word Count",
+    "1.0x (160 WPM)",
+    "1.5x (240 WPM)",
+    "2.0x (320 WPM)",
+    "3.0x (480 WPM)"
+  ],
+  "rows": [
+    {
+      "Document Type": "Long-form web article",
+      "Word Count": "2,500 words",
+      "1.0x (160 WPM)": "15m 38s",
+      "1.5x (240 WPM)": "10m 25s",
+      "2.0x (320 WPM)": "7m 49s",
+      "3.0x (480 WPM)": "5m 13s"
+    },
+    {
+      "Document Type": "Academic paper (12 pp)",
+      "Word Count": "6,000 words",
+      "1.0x (160 WPM)": "37m 30s",
+      "1.5x (240 WPM)": "25m 00s",
+      "2.0x (320 WPM)": "18m 45s",
+      "3.0x (480 WPM)": "12m 30s"
+    },
+    {
+      "Document Type": "Short business report",
+      "Word Count": "15,000 words",
+      "1.0x (160 WPM)": "1h 33m",
+      "1.5x (240 WPM)": "1h 02m",
+      "2.0x (320 WPM)": "46m 53s",
+      "3.0x (480 WPM)": "31m 15s"
+    },
+    {
+      "Document Type": "Non-fiction book",
+      "Word Count": "65,000 words",
+      "1.0x (160 WPM)": "6h 46m",
+      "1.5x (240 WPM)": "4h 31m",
+      "2.0x (320 WPM)": "3h 23m",
+      "3.0x (480 WPM)": "2h 15m"
+    },
+    {
+      "Document Type": "Full-length novel",
+      "Word Count": "95,000 words",
+      "1.0x (160 WPM)": "9h 54m",
+      "1.5x (240 WPM)": "6h 36m",
+      "2.0x (320 WPM)": "4h 57m",
+      "3.0x (480 WPM)": "3h 18m"
+    }
+  ],
+  "notes": "Baseline natural narration sits around 150-170 WPM; experienced screen-reader and audio learners commonly comprehend technical prose cleanly at 1.75x-2.5x."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "4-Stage Standardized Standing Balance Test Protocol & Timing Marks",
+  "category": "Martial Arts & Balance",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://getkungfuai.com/tools/standing-balance-test/",
+  "columns": [
+    "Stage",
+    "Foot Position",
+    "Target Hold",
+    "Diagnostic Check"
+  ],
+  "rows": [
+    {
+      "Stage": "Stage 1",
+      "Foot Position": "Feet side-by-side touching",
+      "Target Hold": "10 seconds",
+      "Diagnostic Check": "Baseline quiet stance sway"
+    },
+    {
+      "Stage": "Stage 2",
+      "Foot Position": "Semi-tandem (instep beside big toe)",
+      "Target Hold": "10 seconds",
+      "Diagnostic Check": "Asymmetric front-back weight split"
+    },
+    {
+      "Stage": "Stage 3",
+      "Foot Position": "Full tandem (heel directly before toe)",
+      "Target Hold": "10 seconds",
+      "Diagnostic Check": "Narrow lateral stability"
+    },
+    {
+      "Stage": "Stage 4",
+      "Foot Position": "Single-leg stance (eyes open)",
+      "Target Hold": "10-30+ seconds",
+      "Diagnostic Check": "Kick chamber and solo-form rooting check"
+    }
+  ],
+  "notes": "Test barefoot on a flat non-slip floor near a wall or chair for safety; record both left and right legs."
+}

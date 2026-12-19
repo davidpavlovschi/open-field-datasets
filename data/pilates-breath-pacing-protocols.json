@@ -1,0 +1,40 @@
+{
+  "name": "Mat Pilates Lateral Thoracic Breath Cadences & Pacing Ratios",
+  "category": "Movement & Pilates",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://herpilates.app/tools/breath-pacer/",
+  "columns": [
+    "Protocol",
+    "Inhale : Exhale Ratio",
+    "Beats / Cycle",
+    "Session Phase"
+  ],
+  "rows": [
+    {
+      "Protocol": "Lateral Rib Expansion",
+      "Inhale : Exhale Ratio": "4s : 4s",
+      "Beats / Cycle": "8s",
+      "Session Phase": "Opening rib-cage mobility warm-up"
+    },
+    {
+      "Protocol": "Core Engagement Exhale",
+      "Inhale : Exhale Ratio": "3s : 5s",
+      "Beats / Cycle": "8s",
+      "Session Phase": "Deep transverse abdominis activation on effort"
+    },
+    {
+      "Protocol": "The Hundred Percussive",
+      "Inhale : Exhale Ratio": "5 pulses in : 5 pulses out",
+      "Beats / Cycle": "10 beats",
+      "Session Phase": "Classic 10-cycle (100-beat) abdominal endurance"
+    },
+    {
+      "Protocol": "Cooldown Parasympathetic",
+      "Inhale : Exhale Ratio": "4s : 6s",
+      "Beats / Cycle": "10s",
+      "Session Phase": "Post-mat heart rate and neck tension release"
+    }
+  ],
+  "notes": "Keep shoulders relaxed away from ears and expand the lower rib cage laterally rather than shrugging upward."
+}

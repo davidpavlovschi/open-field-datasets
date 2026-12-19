@@ -1,0 +1,59 @@
+{
+  "name": "Standard Yarn Weight System & Granny Hexagon Cardigan Gauge Reference",
+  "category": "Fiber Crafts",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://clearstitch.app/granny-square-hexagon-calculator",
+  "columns": [
+    "Weight #",
+    "Category Name",
+    "Typical Hook (mm)",
+    "Sc per 4 in (10 cm)",
+    "Est. Adult M Cardigan Yards"
+  ],
+  "rows": [
+    {
+      "Weight #": "1",
+      "Category Name": "Super Fine / Fingering",
+      "Typical Hook (mm)": "2.25 - 3.5 mm",
+      "Sc per 4 in (10 cm)": "21 - 32 sts",
+      "Est. Adult M Cardigan Yards": "1,600 - 2,100 yds"
+    },
+    {
+      "Weight #": "2",
+      "Category Name": "Fine / Sport",
+      "Typical Hook (mm)": "3.5 - 4.5 mm",
+      "Sc per 4 in (10 cm)": "16 - 20 sts",
+      "Est. Adult M Cardigan Yards": "1,400 - 1,800 yds"
+    },
+    {
+      "Weight #": "3",
+      "Category Name": "Light / DK",
+      "Typical Hook (mm)": "4.5 - 5.5 mm",
+      "Sc per 4 in (10 cm)": "12 - 17 sts",
+      "Est. Adult M Cardigan Yards": "1,250 - 1,650 yds"
+    },
+    {
+      "Weight #": "4",
+      "Category Name": "Medium / Worsted",
+      "Typical Hook (mm)": "5.5 - 6.5 mm",
+      "Sc per 4 in (10 cm)": "11 - 14 sts",
+      "Est. Adult M Cardigan Yards": "1,100 - 1,500 yds"
+    },
+    {
+      "Weight #": "5",
+      "Category Name": "Bulky / Chunky",
+      "Typical Hook (mm)": "6.5 - 9.0 mm",
+      "Sc per 4 in (10 cm)": "8 - 11 sts",
+      "Est. Adult M Cardigan Yards": "850 - 1,150 yds"
+    },
+    {
+      "Weight #": "6",
+      "Category Name": "Super Bulky",
+      "Typical Hook (mm)": "9.0 - 15.0 mm",
+      "Sc per 4 in (10 cm)": "7 - 9 sts",
+      "Est. Adult M Cardigan Yards": "650 - 900 yds"
+    }
+  ],
+  "notes": "Always swatch and block before sizing garments; a 1-stitch difference per 4 inches shifts a 42-inch cardigan chest by 3+ inches."
+}

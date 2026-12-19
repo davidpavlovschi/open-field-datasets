@@ -1,0 +1,73 @@
+{
+  "name": "IBJJF Competition Illegal Techniques Quick-Audit Matrix by Belt",
+  "category": "Brazilian Jiu-Jitsu Rules",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://grappling-ai.com/tools/ibjjf-illegal-techniques/",
+  "columns": [
+    "Technique",
+    "White Belt",
+    "Blue Belt",
+    "Purple Belt",
+    "Brown / Black Belt"
+  ],
+  "rows": [
+    {
+      "Technique": "Jumping Closed Guard",
+      "White Belt": "Illegal",
+      "Blue Belt": "Legal",
+      "Purple Belt": "Legal",
+      "Brown / Black Belt": "Legal"
+    },
+    {
+      "Technique": "Wrist Locks",
+      "White Belt": "Illegal",
+      "Blue Belt": "Legal",
+      "Purple Belt": "Legal",
+      "Brown / Black Belt": "Legal"
+    },
+    {
+      "Technique": "Straight Ankle Lock (no reap)",
+      "White Belt": "Legal",
+      "Blue Belt": "Legal",
+      "Purple Belt": "Legal",
+      "Brown / Black Belt": "Legal"
+    },
+    {
+      "Technique": "Kneebar & Toe Hold",
+      "White Belt": "Illegal",
+      "Blue Belt": "Illegal",
+      "Purple Belt": "Illegal",
+      "Brown / Black Belt": "Legal"
+    },
+    {
+      "Technique": "Calf Slicer & Bicep Slicer",
+      "White Belt": "Illegal",
+      "Blue Belt": "Illegal",
+      "Purple Belt": "Illegal",
+      "Brown / Black Belt": "Legal"
+    },
+    {
+      "Technique": "Heel Hook (Gi)",
+      "White Belt": "Illegal",
+      "Blue Belt": "Illegal",
+      "Purple Belt": "Illegal",
+      "Brown / Black Belt": "Illegal"
+    },
+    {
+      "Technique": "Heel Hook & Reaping (Adult No-Gi)",
+      "White Belt": "Illegal",
+      "Blue Belt": "Illegal",
+      "Purple Belt": "Illegal",
+      "Brown / Black Belt": "Legal (Brown/Black No-Gi only)"
+    },
+    {
+      "Technique": "Slamming out of Submission",
+      "White Belt": "Illegal (DQ)",
+      "Blue Belt": "Illegal (DQ)",
+      "Purple Belt": "Illegal (DQ)",
+      "Brown / Black Belt": "Illegal (DQ)"
+    }
+  ],
+  "notes": "Youth and Juvenile divisions carry stricter rules; always confirm current IBJJF Rule Book edition prior to weigh-in."
+}

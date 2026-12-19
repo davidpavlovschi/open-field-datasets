@@ -1,0 +1,35 @@
+{
+  "name": "26 Standard JKA Shotokan Kata List & 2026 WKF Scoring Rules",
+  "category": "Karate",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://karate-ai.com/tools/kata-embusen-atlas/",
+  "columns": [
+    "Tier",
+    "Kata Count",
+    "Standard Kata Included"
+  ],
+  "rows": [
+    {
+      "Tier": "Kyu Foundation (Heian + Tekki 1)",
+      "Kata Count": "6 kata",
+      "Standard Kata Included": "Heian Shodan, Nidan, Sandan, Yondan, Godan; Tekki Shodan"
+    },
+    {
+      "Tier": "Core Black Belt (Shodan-Nidan)",
+      "Kata Count": "6 kata",
+      "Standard Kata Included": "Bassai Dai, Kanku Dai, Jion, Empi, Hangetsu, Jitte"
+    },
+    {
+      "Tier": "Advanced Tekki & Dai/Sho Pairs",
+      "Kata Count": "7 kata",
+      "Standard Kata Included": "Tekki Nidan, Tekki Sandan, Bassai Sho, Kanku Sho, Gojushiho Dai, Gojushiho Sho, Nijushiho"
+    },
+    {
+      "Tier": "Master / Specialty Kata",
+      "Kata Count": "7 kata",
+      "Standard Kata Included": "Gankaku, Sochin, Meikyo, Chinte, Jiin, Unsu, Wankan"
+    }
+  ],
+  "notes": "WKF 2026 kata bouts use 5-judge or 7-judge panel decisions with Article 5.11 tie-break resolution in round-robin pools."
+}

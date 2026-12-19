@@ -1,0 +1,50 @@
+{
+  "name": "Kodokan Judo 68 Official Throws & 2025-2028 IJF Scoring Reference",
+  "category": "Judo",
+  "updated": "2026-12-19",
+  "license": "CC0-1.0",
+  "source_tool": "https://judo-ai.app/tools/kodokan-gokyo-atlas/",
+  "columns": [
+    "Classification / Rule",
+    "Count / Timing",
+    "Representative Examples"
+  ],
+  "rows": [
+    {
+      "Classification / Rule": "Dai Ikkyo (Group 1)",
+      "Count / Timing": "8 throws",
+      "Representative Examples": "De-ashi-harai, Hiza-guruma, O-soto-gari, O-goshi"
+    },
+    {
+      "Classification / Rule": "Dai Nikyo (Group 2)",
+      "Count / Timing": "8 throws",
+      "Representative Examples": "Ko-soto-gari, Kouchi-gari, Koshi-guruma, Harai-goshi"
+    },
+    {
+      "Classification / Rule": "Dai Sankyo (Group 3)",
+      "Count / Timing": "8 throws",
+      "Representative Examples": "Ko-soto-gake, Tsuri-goshi, Tai-otoshi, Uchi-mata"
+    },
+    {
+      "Classification / Rule": "Dai Yonkyo (Group 4)",
+      "Count / Timing": "8 throws",
+      "Representative Examples": "Sumi-gaeshi, Tani-otoshi, Sukui-nage, Kata-guruma"
+    },
+    {
+      "Classification / Rule": "Dai Gokyo (Group 5)",
+      "Count / Timing": "8 throws",
+      "Representative Examples": "O-soto-guruma, Uki-waza, Yoko-wakare, Ura-nage"
+    },
+    {
+      "Classification / Rule": "Habukareta + Shinmeisho",
+      "Count / Timing": "8 + 20 throws",
+      "Representative Examples": "Obi-otoshi, Morote-gari, Sode-tsurikomi-goshi, Ippon-seoi-nage"
+    },
+    {
+      "Classification / Rule": "IJF Osaekomi (2025-2028)",
+      "Count / Timing": "5s Yuko / 10s Waza-ari / 20s Ippon",
+      "Representative Examples": "Yuko restored under the 2025-2028 IJF Olympic cycle rules"
+    }
+  ],
+  "notes": "Total Kodokan Nage-waza curriculum = 68 official throws."
+}
